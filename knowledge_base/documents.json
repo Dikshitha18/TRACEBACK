@@ -1,0 +1,365 @@
+
+[
+    {
+  "id": "PY_001",
+  "title": "Understanding ModuleNotFoundError - Missing Python Module or Package",
+  "category": "Python Dependencies",
+  "explanation": "ModuleNotFoundError occurs when Python cannot find a module or package required by an import statement. Typical messages include No module named pandas, No module named requests, module not found, package not installed, and Python cannot import an installed module. It commonly indicates that a required dependency is missing or unavailable in the active Python environment.",
+  "common_causes": [
+    "The required Python package or module is not installed.",
+    "The package is installed in a different Python environment.",
+    "The active virtual environment is not activated.",
+    "The module name is misspelled.",
+    "The project or module search path is incorrectly configured.",
+    "A required dependency is missing from the project installation."
+  ],
+  "investigation_steps": [
+    "Read the missing module name from the exception message.",
+    "Identify the Python interpreter running the application.",
+    "Check whether the package is installed using python -m pip show package_name.",
+    "Verify that the correct virtual environment is activated.",
+    "Install the missing dependency if appropriate.",
+    "Verify the import statement and module search path."
+  ],
+  "source_url": "https://docs.python.org/3/library/exceptions.html#ModuleNotFoundError"
+},
+  
+{
+  "id": "PY_002",
+  "title": "Understanding ImportError - Missing Imported Name or Symbol",
+  "category": "Python Imports",
+  "explanation": "ImportError occurs when Python finds a module but cannot complete the requested import. Common messages include cannot import name, cannot import function, cannot import class, attempted relative import with no known parent package, and partially initialized module. Unlike ModuleNotFoundError, the requested module may exist, but a specific name or import operation is unavailable.",
+  "common_causes": [
+    "The requested function, class, or variable does not exist in the module.",
+    "The requested name is misspelled.",
+    "Circular imports between modules.",
+    "The installed package version does not provide the requested name.",
+    "Incorrect relative or absolute import statements.",
+    "The module is partially initialized during a circular import."
+  ],
+  "investigation_steps": [
+    "Identify the exact module and requested name mentioned in the exception.",
+    "Verify that the requested function, class, or variable exists in the module.",
+    "Check spelling and capitalization.",
+    "Inspect related imports for circular dependencies.",
+    "Verify the installed package version.",
+    "Test the import independently and review the package structure."
+  ],
+  "source_url": "https://docs.python.org/3/library/exceptions.html#ImportError"
+}
+,
+  
+{
+  "id": "PY_003",
+  "title": "Understanding FileNotFoundError - Missing Files and Configuration Files",
+  "category": "File System and File Paths",
+  "explanation": "FileNotFoundError occurs when an application attempts to access a file or directory that cannot be found at the specified path. This includes missing configuration files such as config.json, settings.json, .env files, YAML files, JSON files, text files, and other application resources. Typical messages include file does not exist, file not found, cannot locate config.json, and no such file or directory.",
+  "common_causes": [
+    "The requested file or configuration file does not exist.",
+    "The application uses an incorrect file path.",
+    "The current working directory differs from the expected directory.",
+    "The file was moved, renamed, or deleted.",
+    "The filename or extension does not match.",
+    "A relative path is resolved from an unexpected directory.",
+    "A required configuration file was not included in deployment."
+  ],
+  "investigation_steps": [
+    "Identify the exact missing filename and path from the exception.",
+    "Check whether the file exists at the specified location.",
+    "Inspect the application's current working directory.",
+    "Verify the filename, extension, and path spelling.",
+    "Check whether relative paths are resolved correctly.",
+    "Verify that required configuration files are included in the deployment.",
+    "Use an appropriate absolute or resolved path when necessary."
+  ],
+  "source_url": "https://docs.python.org/3/library/exceptions.html#FileNotFoundError"
+}
+,
+  {
+    "id": "PY_004",
+    "title": "Understanding PermissionError",
+    "category": "File System",
+    "explanation": "PermissionError occurs when an operation is denied because the process does not have sufficient permissions to access a resource.",
+    "common_causes": [
+      "Insufficient file or directory permissions.",
+      "The file is locked by another process.",
+      "The application is accessing a protected location.",
+      "The current user lacks required access rights."
+    ],
+    "investigation_steps": [
+      "Identify the resource and operation that failed.",
+      "Check the permissions of the file or directory.",
+      "Determine which user account runs the application.",
+      "Check whether another process is locking the resource.",
+      "Use the minimum additional permissions required."
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#PermissionError"
+  },
+  
+{
+  "id": "PY_005",
+  "title": "Understanding TypeError - Unsupported Operations Between Data Types",
+  "category": "Python Programming",
+  "explanation": "TypeError occurs when an operation or function is applied to an object of an inappropriate data type. It commonly appears when Python cannot perform an operation because the supplied types are incompatible. Typical messages include unsupported operand type, unsupported operand type(s) for +, can only concatenate str (not int) to str, object is not callable, and argument of the wrong type. For example, adding a string and an integer without conversion can raise TypeError. This differs from ValueError, where the type is acceptable but the supplied value is inappropriate.",
+  "common_causes": [
+    "Adding or combining incompatible data types, such as a string and an integer.",
+    "Passing an argument of an unsupported type to a function.",
+    "Using an operator with operands that do not support that operation.",
+    "Providing an incorrect number or type of function arguments.",
+    "Calling a non-callable object.",
+    "Passing an object where a different data type is required."
+  ],
+  "investigation_steps": [
+    "Read the complete TypeError exception message.",
+    "Identify the exact operation or function that failed.",
+    "Inspect the types of all involved values using type().",
+    "Check whether the operation supports the supplied data types.",
+    "Compare supplied arguments with the function signature.",
+    "Apply an appropriate type conversion or correct the operation.",
+    "Distinguish an unsupported data type from an invalid value."
+  ],
+  "source_url": "https://docs.python.org/3/library/exceptions.html#TypeError"
+}
+,
+  {
+    "id": "PY_006",
+    "title": "Understanding ValueError",
+    "category": "Python Programming",
+    "explanation": "ValueError occurs when an operation receives an argument of the correct general type but with an inappropriate value.",
+    "common_causes": [
+      "Converting an invalid string to a number.",
+      "Supplying a value outside an expected range.",
+      "Passing an unsupported value to a function.",
+      "Providing incorrectly formatted input."
+    ],
+    "investigation_steps": [
+      "Identify the function or operation that raised the error.",
+      "Inspect the actual input value.",
+      "Compare the value with the expected format or range.",
+      "Validate external input before processing.",
+      "Handle invalid values with appropriate error handling."
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#ValueError"
+  },
+  {
+    "id": "PY_007",
+    "title": "Understanding KeyError",
+    "category": "Python Data Structures",
+    "explanation": "KeyError occurs when a mapping, such as a dictionary, is accessed using a key that does not exist.",
+    "common_causes": [
+      "The requested key is absent.",
+      "The key name contains a spelling or capitalization mismatch.",
+      "Input data does not contain an expected field.",
+      "The dictionary was modified before access."
+    ],
+    "investigation_steps": [
+      "Read the missing key from the exception message.",
+      "Inspect the available dictionary keys.",
+      "Check spelling and capitalization.",
+      "Verify the structure of incoming data.",
+      "Use key existence checks or dict.get() when appropriate."
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#KeyError"
+  },
+  {
+    "id": "PY_008",
+    "title": "Understanding IndexError",
+    "category": "Python Data Structures",
+    "explanation": "IndexError occurs when a sequence is accessed using an index that is outside its valid range.",
+    "common_causes": [
+      "Accessing an empty list or sequence.",
+      "Using an index greater than or equal to the sequence length.",
+      "Incorrect loop boundaries.",
+      "Assuming input data always contains enough elements."
+    ],
+    "investigation_steps": [
+      "Identify the sequence and failing index.",
+      "Check the sequence length before access.",
+      "Inspect loop start and end conditions.",
+      "Verify assumptions about input size.",
+      "Use safe iteration or appropriate bounds checks."
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#IndexError"
+  },
+  {
+    "id": "PY_009",
+    "title": "Understanding AttributeError",
+    "category": "Python Programming",
+    "explanation": "AttributeError occurs when an object does not support the requested attribute or method.",
+    "common_causes": [
+      "Using an attribute that does not exist.",
+      "Calling a method on an unexpected object type.",
+      "A variable contains None instead of the expected object.",
+      "Incorrect attribute or method spelling."
+    ],
+    "investigation_steps": [
+      "Identify the object and missing attribute.",
+      "Inspect the object's actual type.",
+      "Check whether the object is None.",
+      "Verify the attribute name and class definition.",
+      "Trace where the object was created or assigned."
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#AttributeError"
+  },
+  
+{
+  "id": "NET_001",
+  "title": "Understanding ConnectionRefusedError - General Network Connection Refused",
+  "category": "Network Connectivity",
+  "explanation": "ConnectionRefusedError occurs when an application attempts to establish a network connection but the connection is actively refused. It is a general network connectivity error that can occur when connecting to localhost, a remote server, or a service using a specific host and port. Typical messages include ConnectionRefusedError, connection refused, [Errno 111] Connection refused, and [WinError 10061] No connection could be made because the target machine actively refused it. This error does not necessarily indicate a database problem. Use this document for general TCP or network connection failures when no database-specific context is provided.",
+  "common_causes": [
+    "The destination application or network service is not running.",
+    "The destination host or port is incorrect.",
+    "No process is listening on the requested port.",
+    "A firewall or network rule is actively rejecting the connection.",
+    "The service is listening on a different network interface.",
+    "The application is attempting to connect to localhost when the service is running on another host."
+  ],
+  "investigation_steps": [
+    "Identify the destination hostname, IP address, and port.",
+    "Check whether the destination service is running.",
+    "Verify that a process is listening on the requested port.",
+    "Check whether the connection target should be localhost or a remote host.",
+    "Inspect firewall and network access rules.",
+    "Review service logs for startup or listener errors.",
+    "If the destination is a database, investigate database-specific connection guidance instead."
+  ],
+  "source_url": "https://docs.python.org/3/library/errno.html"
+}
+,
+  {
+    "id": "DB_001",
+    "title": "Investigating Database Connection Timeouts",
+    "category": "Database Connectivity",
+    "explanation": "A database connection timeout occurs when a client cannot establish or complete a database connection within the configured time limit.",
+    "common_causes": [
+      "Database server is unavailable or overloaded.",
+      "Network latency or connectivity problems.",
+      "Incorrect database hostname or port.",
+      "Connection pool exhaustion.",
+      "Database connection timeout configured too aggressively."
+    ],
+    "investigation_steps": [
+      "Identify the database host, port, and timeout setting.",
+      "Check database server health and availability.",
+      "Verify network connectivity from the application host.",
+      "Inspect connection pool usage and database load.",
+      "Review database and application logs around the failure."
+    ],
+    "source_url": "https://www.postgresql.org/docs/current/libpq-connect.html"
+  },
+
+{
+  "id": "DB_002",
+  "title": "Investigating Database Connection Refused Errors",
+  "category": "Database Connectivity",
+  "explanation": "A database connection refused error occurs when an application attempts to connect to a database server but the connection is actively rejected. This can happen when the database service is not running or is not listening on the configured host and port.",
+  "common_causes": [
+    "The database server is stopped or unavailable.",
+    "The database is not listening on the configured port.",
+    "The application uses an incorrect database hostname or port.",
+    "A firewall or network rule rejects the connection.",
+    "The database service is listening only on a different network interface."
+  ],
+  "investigation_steps": [
+    "Identify the database hostname and port from the connection configuration.",
+    "Check whether the database service is running.",
+    "Verify that the database is listening on the expected port.",
+    "Test network connectivity from the application host.",
+    "Inspect firewall and database access configuration.",
+    "Review database server logs for connection-related errors."
+  ],
+  "source_url": "https://www.postgresql.org/docs/current/runtime-config-connection.html"
+},
+
+  
+{
+  "id": "CFG_001",
+  "title": "Investigating Missing Environment Variables and Application Configuration",
+  "category": "Configuration and Environment Variables",
+  "explanation": "A missing environment variable occurs when an application expects a configuration value that is not defined or available in its runtime environment. Common examples include SECRET_KEY, DATABASE_URL, API_KEY, and other environment-based settings. Typical error messages include environment variable is undefined, missing SECRET_KEY, SECRET_KEY not found, unset environment variable, and missing application configuration. This problem concerns configuration values stored in the runtime environment, rather than missing files on disk.",
+  "common_causes": [
+    "The required environment variable was never configured.",
+    "SECRET_KEY, DATABASE_URL, or another required configuration variable is missing.",
+    "The environment file was not loaded.",
+    "The variable name differs from the expected name.",
+    "The application runs under a different environment or user.",
+    "Deployment environment configuration is incomplete.",
+    "Variable names contain spelling or capitalization differences."
+  ],
+  "investigation_steps": [
+    "Identify the exact environment variable expected by the application.",
+    "Check whether the variable exists in the application's runtime environment.",
+    "Verify that environment-file loading is configured correctly.",
+    "Compare local and deployment environment configuration.",
+    "Check spelling and capitalization of variable names.",
+    "Verify that required configuration values are supplied securely.",
+    "Avoid exposing secret values in application logs."
+  ],
+  "source_url": "https://docs.python.org/3/library/os.html#os.environ"
+}
+,
+  {
+    "id": "API_001",
+    "title": "Investigating FastAPI Request Validation Errors",
+    "category": "API Validation",
+    "explanation": "FastAPI request validation errors occur when incoming request data does not satisfy the validation requirements defined by the endpoint or its data models.",
+    "common_causes": [
+      "A required field is missing.",
+      "A field has an incompatible data type.",
+      "A value violates a declared constraint.",
+      "The request body does not match the expected schema.",
+      "Incorrect parameter location or request format."
+    ],
+    "investigation_steps": [
+      "Inspect the response validation details.",
+      "Identify the endpoint and failing field.",
+      "Compare the request payload with the endpoint schema.",
+      "Check required fields, types, and constraints.",
+      "Correct the client payload or endpoint model as appropriate."
+    ],
+    "source_url": "https://fastapi.tiangolo.com/tutorial/body/"
+  },
+  {
+    "id": "HTTP_001",
+    "title": "Understanding HTTP 401 and 403 Errors",
+    "category": "HTTP Authentication and Authorization",
+    "explanation": "HTTP 401 indicates that valid authentication credentials are missing or unacceptable. HTTP 403 indicates that the server understood the request but refuses to authorize it.",
+    "common_causes": [
+      "Missing or invalid authentication credentials.",
+      "Expired access token.",
+      "Insufficient permissions for the requested resource.",
+      "Incorrect authorization configuration.",
+      "Access restrictions imposed by the server."
+    ],
+    "investigation_steps": [
+      "Check the HTTP status code and response body.",
+      "Inspect whether the request includes the required authentication credentials.",
+      "Verify token validity and expiration when applicable.",
+      "Check the authenticated user's permissions and roles.",
+      "Review server authorization rules and access logs."
+    ],
+    "source_url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
+  },
+  {
+    "id": "HTTP_002",
+    "title": "Investigating HTTP 500 Internal Server Errors",
+    "category": "HTTP Server Errors",
+    "explanation": "HTTP 500 Internal Server Error indicates that the server encountered an unexpected condition that prevented it from fulfilling a request.",
+    "common_causes": [
+      "Unhandled application exception.",
+      "Unexpected database or external service failure.",
+      "Incorrect server configuration.",
+      "Unexpected input triggering an application bug.",
+      "Resource exhaustion or runtime failure."
+    ],
+    "investigation_steps": [
+      "Identify the affected endpoint and request.",
+      "Inspect application logs and traceback details.",
+      "Correlate the request with database and dependency failures.",
+      "Check recent deployments and configuration changes.",
+      "Reproduce the failure safely and test the suspected fix."
+    ],
+    "source_url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+  }
+]

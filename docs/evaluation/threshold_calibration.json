@@ -1,0 +1,455 @@
+{
+    "summary": {
+        "total_queries": 40,
+        "relevant_queries": 32,
+        "irrelevant_queries": 8,
+        "top3_expected_document_coverage": 1.0,
+        "minimum_relevant_score": 0.3423660397529602,
+        "maximum_irrelevant_score": 0.15852952003479004,
+        "original_threshold": 0.3
+    },
+    "threshold_comparison": [
+        {
+            "threshold": 0.1,
+            "relevant_accepted": 32,
+            "false_rejections": 0,
+            "unrelated_rejected": 5,
+            "relevant_total": 32,
+            "unrelated_total": 8
+        },
+        {
+            "threshold": 0.15,
+            "relevant_accepted": 32,
+            "false_rejections": 0,
+            "unrelated_rejected": 7,
+            "relevant_total": 32,
+            "unrelated_total": 8
+        },
+        {
+            "threshold": 0.2,
+            "relevant_accepted": 32,
+            "false_rejections": 0,
+            "unrelated_rejected": 8,
+            "relevant_total": 32,
+            "unrelated_total": 8
+        },
+        {
+            "threshold": 0.25,
+            "relevant_accepted": 32,
+            "false_rejections": 0,
+            "unrelated_rejected": 8,
+            "relevant_total": 32,
+            "unrelated_total": 8
+        },
+        {
+            "threshold": 0.3,
+            "relevant_accepted": 32,
+            "false_rejections": 0,
+            "unrelated_rejected": 8,
+            "relevant_total": 32,
+            "unrelated_total": 8
+        },
+        {
+            "threshold": 0.35,
+            "relevant_accepted": 31,
+            "false_rejections": 1,
+            "unrelated_rejected": 8,
+            "relevant_total": 32,
+            "unrelated_total": 8
+        },
+        {
+            "threshold": 0.375,
+            "relevant_accepted": 31,
+            "false_rejections": 1,
+            "unrelated_rejected": 8,
+            "relevant_total": 32,
+            "unrelated_total": 8
+        },
+        {
+            "threshold": 0.4,
+            "relevant_accepted": 31,
+            "false_rejections": 1,
+            "unrelated_rejected": 8,
+            "relevant_total": 32,
+            "unrelated_total": 8
+        },
+        {
+            "threshold": 0.45,
+            "relevant_accepted": 27,
+            "false_rejections": 5,
+            "unrelated_rejected": 8,
+            "relevant_total": 32,
+            "unrelated_total": 8
+        },
+        {
+            "threshold": 0.5,
+            "relevant_accepted": 22,
+            "false_rejections": 10,
+            "unrelated_rejected": 8,
+            "relevant_total": 32,
+            "unrelated_total": 8
+        }
+    ],
+    "query_results": [
+        {
+            "query": "Python reports that the installed package cannot be found",
+            "expected_id": "PY_001",
+            "top1_id": "PY_001",
+            "top1_score": 0.6414107084274292,
+            "expected_rank": 1,
+            "expected_score": 0.6414107084274292,
+            "expected_in_top3": true
+        },
+        {
+            "query": "Importing the numpy library fails because the module is unavailable",
+            "expected_id": "PY_001",
+            "top1_id": "PY_002",
+            "top1_score": 0.5896799564361572,
+            "expected_rank": 2,
+            "expected_score": 0.5741750001907349,
+            "expected_in_top3": true
+        },
+        {
+            "query": "An import statement fails because a requested class is not exported",
+            "expected_id": "PY_002",
+            "top1_id": "PY_002",
+            "top1_score": 0.5599987506866455,
+            "expected_rank": 1,
+            "expected_score": 0.5599987506866455,
+            "expected_in_top3": true
+        },
+        {
+            "query": "Python finds the package but cannot import the requested function",
+            "expected_id": "PY_002",
+            "top1_id": "PY_002",
+            "top1_score": 0.6112428903579712,
+            "expected_rank": 1,
+            "expected_score": 0.6112428903579712,
+            "expected_in_top3": true
+        },
+        {
+            "query": "The program crashes because a required data file is missing",
+            "expected_id": "PY_003",
+            "top1_id": "PY_003",
+            "top1_score": 0.5248146653175354,
+            "expected_rank": 1,
+            "expected_score": 0.5248146653175354,
+            "expected_in_top3": true
+        },
+        {
+            "query": "Cannot open the application configuration file because the path is invalid",
+            "expected_id": "PY_003",
+            "top1_id": "PY_003",
+            "top1_score": 0.639126181602478,
+            "expected_rank": 1,
+            "expected_score": 0.639126181602478,
+            "expected_in_top3": true
+        },
+        {
+            "query": "The operating system refuses permission to modify a file",
+            "expected_id": "PY_004",
+            "top1_id": "PY_004",
+            "top1_score": 0.5552510023117065,
+            "expected_rank": 1,
+            "expected_score": 0.5552510023117065,
+            "expected_in_top3": true
+        },
+        {
+            "query": "Python cannot access a directory due to insufficient permissions",
+            "expected_id": "PY_004",
+            "top1_id": "PY_004",
+            "top1_score": 0.5930535793304443,
+            "expected_rank": 1,
+            "expected_score": 0.5930535793304443,
+            "expected_in_top3": true
+        },
+        {
+            "query": "A function received an argument of an unsupported data type",
+            "expected_id": "PY_005",
+            "top1_id": "PY_005",
+            "top1_score": 0.6130754947662354,
+            "expected_rank": 1,
+            "expected_score": 0.6130754947662354,
+            "expected_in_top3": true
+        },
+        {
+            "query": "The program tries to combine incompatible objects using an operator",
+            "expected_id": "PY_005",
+            "top1_id": "PY_005",
+            "top1_score": 0.47711873054504395,
+            "expected_rank": 1,
+            "expected_score": 0.47711873054504395,
+            "expected_in_top3": true
+        },
+        {
+            "query": "The input string cannot be converted into a valid floating point number",
+            "expected_id": "PY_006",
+            "top1_id": "PY_006",
+            "top1_score": 0.43727296590805054,
+            "expected_rank": 1,
+            "expected_score": 0.43727296590805054,
+            "expected_in_top3": true
+        },
+        {
+            "query": "A function received the correct type but an invalid value",
+            "expected_id": "PY_006",
+            "top1_id": "PY_006",
+            "top1_score": 0.5222463011741638,
+            "expected_rank": 1,
+            "expected_score": 0.5222463011741638,
+            "expected_in_top3": true
+        },
+        {
+            "query": "Trying to access a dictionary entry using a missing key",
+            "expected_id": "PY_007",
+            "top1_id": "PY_007",
+            "top1_score": 0.6408584713935852,
+            "expected_rank": 1,
+            "expected_score": 0.6408584713935852,
+            "expected_in_top3": true
+        },
+        {
+            "query": "The requested configuration key is absent from the dictionary",
+            "expected_id": "PY_007",
+            "top1_id": "CFG_001",
+            "top1_score": 0.4807472825050354,
+            "expected_rank": 2,
+            "expected_score": 0.4652876853942871,
+            "expected_in_top3": true
+        },
+        {
+            "query": "Code attempts to access an element beyond the list boundaries",
+            "expected_id": "PY_008",
+            "top1_id": "PY_008",
+            "top1_score": 0.4132267236709595,
+            "expected_rank": 1,
+            "expected_score": 0.4132267236709595,
+            "expected_in_top3": true
+        },
+        {
+            "query": "The requested sequence position is outside the valid range",
+            "expected_id": "PY_008",
+            "top1_id": "PY_008",
+            "top1_score": 0.44710707664489746,
+            "expected_rank": 1,
+            "expected_score": 0.44710707664489746,
+            "expected_in_top3": true
+        },
+        {
+            "query": "An object does not provide the requested method or property",
+            "expected_id": "PY_009",
+            "top1_id": "PY_009",
+            "top1_score": 0.3423660397529602,
+            "expected_rank": 1,
+            "expected_score": 0.3423660397529602,
+            "expected_in_top3": true
+        },
+        {
+            "query": "Trying to call a method on an object that does not support it",
+            "expected_id": "PY_009",
+            "top1_id": "PY_009",
+            "top1_score": 0.4317173957824707,
+            "expected_rank": 1,
+            "expected_score": 0.4317173957824707,
+            "expected_in_top3": true
+        },
+        {
+            "query": "The application cannot establish a TCP socket connection to the server",
+            "expected_id": "NET_001",
+            "top1_id": "NET_001",
+            "top1_score": 0.4986855089664459,
+            "expected_rank": 1,
+            "expected_score": 0.4986855089664459,
+            "expected_in_top3": true
+        },
+        {
+            "query": "A remote host actively refuses the application's network connection",
+            "expected_id": "NET_001",
+            "top1_id": "NET_001",
+            "top1_score": 0.5085464715957642,
+            "expected_rank": 1,
+            "expected_score": 0.5085464715957642,
+            "expected_in_top3": true
+        },
+        {
+            "query": "The database connection attempt exceeds its configured timeout",
+            "expected_id": "DB_001",
+            "top1_id": "DB_001",
+            "top1_score": 0.7823370099067688,
+            "expected_rank": 1,
+            "expected_score": 0.7823370099067688,
+            "expected_in_top3": true
+        },
+        {
+            "query": "The application waits too long for the database to respond",
+            "expected_id": "DB_001",
+            "top1_id": "DB_001",
+            "top1_score": 0.5151389837265015,
+            "expected_rank": 1,
+            "expected_score": 0.5151389837265015,
+            "expected_in_top3": true
+        },
+        {
+            "query": "The application cannot read its required API key from the environment",
+            "expected_id": "CFG_001",
+            "top1_id": "CFG_001",
+            "top1_score": 0.5698954463005066,
+            "expected_rank": 1,
+            "expected_score": 0.5698954463005066,
+            "expected_in_top3": true
+        },
+        {
+            "query": "A required database URL environment setting has not been configured",
+            "expected_id": "CFG_001",
+            "top1_id": "CFG_001",
+            "top1_score": 0.5414267778396606,
+            "expected_rank": 1,
+            "expected_score": 0.5414267778396606,
+            "expected_in_top3": true
+        },
+        {
+            "query": "FastAPI rejects a submitted payload because a field has the wrong type",
+            "expected_id": "API_001",
+            "top1_id": "API_001",
+            "top1_score": 0.7118947505950928,
+            "expected_rank": 1,
+            "expected_score": 0.7118947505950928,
+            "expected_in_top3": true
+        },
+        {
+            "query": "An API request body does not satisfy the endpoint's required schema",
+            "expected_id": "API_001",
+            "top1_id": "API_001",
+            "top1_score": 0.5777667760848999,
+            "expected_rank": 1,
+            "expected_score": 0.5777667760848999,
+            "expected_in_top3": true
+        },
+        {
+            "query": "The server denies access because the request lacks valid authentication",
+            "expected_id": "HTTP_001",
+            "top1_id": "HTTP_001",
+            "top1_score": 0.6195263266563416,
+            "expected_rank": 1,
+            "expected_score": 0.6195263266563416,
+            "expected_in_top3": true
+        },
+        {
+            "query": "An authenticated user is not authorized to access a protected resource",
+            "expected_id": "HTTP_001",
+            "top1_id": "HTTP_001",
+            "top1_score": 0.4824272394180298,
+            "expected_rank": 1,
+            "expected_score": 0.4824272394180298,
+            "expected_in_top3": true
+        },
+        {
+            "query": "The web server encounters an unexpected internal failure while processing a request",
+            "expected_id": "HTTP_002",
+            "top1_id": "HTTP_002",
+            "top1_score": 0.6629271507263184,
+            "expected_rank": 1,
+            "expected_score": 0.6629271507263184,
+            "expected_in_top3": true
+        },
+        {
+            "query": "An application endpoint returns a server-side error with status code 500",
+            "expected_id": "HTTP_002",
+            "top1_id": "HTTP_002",
+            "top1_score": 0.690106987953186,
+            "expected_rank": 1,
+            "expected_score": 0.690106987953186,
+            "expected_in_top3": true
+        },
+        {
+            "query": "The PostgreSQL service is not accepting incoming client connections",
+            "expected_id": "DB_002",
+            "top1_id": "DB_002",
+            "top1_score": 0.48159170150756836,
+            "expected_rank": 1,
+            "expected_score": 0.48159170150756836,
+            "expected_in_top3": true
+        },
+        {
+            "query": "The application cannot establish a connection because the database server refuses it",
+            "expected_id": "DB_002",
+            "top1_id": "DB_002",
+            "top1_score": 0.7855337858200073,
+            "expected_rank": 1,
+            "expected_score": 0.7855337858200073,
+            "expected_in_top3": true
+        },
+        {
+            "query": "How can I improve my public speaking skills?",
+            "expected_id": null,
+            "top1_id": "PY_004",
+            "top1_score": -0.007098717615008354,
+            "expected_rank": null,
+            "expected_score": null,
+            "expected_in_top3": null
+        },
+        {
+            "query": "Explain the process of photosynthesis in plants",
+            "expected_id": null,
+            "top1_id": "DB_002",
+            "top1_score": 0.15852952003479004,
+            "expected_rank": null,
+            "expected_score": null,
+            "expected_in_top3": null
+        },
+        {
+            "query": "What are some good recipes for homemade pizza?",
+            "expected_id": null,
+            "top1_id": "CFG_001",
+            "top1_score": 0.023063771426677704,
+            "expected_rank": null,
+            "expected_score": null,
+            "expected_in_top3": null
+        },
+        {
+            "query": "Describe the history of the Roman Empire",
+            "expected_id": null,
+            "top1_id": "PY_004",
+            "top1_score": -0.01622786559164524,
+            "expected_rank": null,
+            "expected_score": null,
+            "expected_in_top3": null
+        },
+        {
+            "query": "How do I prepare for a marathon?",
+            "expected_id": null,
+            "top1_id": "CFG_001",
+            "top1_score": 0.10142732411623001,
+            "expected_rank": null,
+            "expected_score": null,
+            "expected_in_top3": null
+        },
+        {
+            "query": "Explain how solar panels generate electricity",
+            "expected_id": null,
+            "top1_id": "PY_001",
+            "top1_score": 0.0874672383069992,
+            "expected_rank": null,
+            "expected_score": null,
+            "expected_in_top3": null
+        },
+        {
+            "query": "What are the best places to visit in Switzerland?",
+            "expected_id": null,
+            "top1_id": "API_001",
+            "top1_score": 0.06967953592538834,
+            "expected_rank": null,
+            "expected_score": null,
+            "expected_in_top3": null
+        },
+        {
+            "query": "Write a short story about a magical forest",
+            "expected_id": null,
+            "top1_id": "DB_002",
+            "top1_score": 0.11828473210334778,
+            "expected_rank": null,
+            "expected_score": null,
+            "expected_in_top3": null
+        }
+    ]
+}

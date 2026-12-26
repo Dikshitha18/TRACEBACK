@@ -1,0 +1,214 @@
+{
+  "blank_line_numbers": [],
+  "events": [
+    {
+      "category": "General",
+      "context": [
+        "2026-12-25 10:00:00 INFO Application startup initiated",
+        "2026-12-25 10:00:01 INFO Loading application dependencies",
+        "2026-12-25 10:00:02 ERROR ModuleNotFoundError: No module named requests"
+      ],
+      "error_message": "2026-12-25 10:00:00 INFO Application startup initiated",
+      "error_type": "Unknown error",
+      "exception": null,
+      "exception_message": null,
+      "line_number": 1,
+      "message": "2026-12-25 10:00:00 INFO Application startup initiated",
+      "severity": "INFO",
+      "timestamp": "2026-12-25 10:00:00"
+    },
+    {
+      "category": "General",
+      "context": [
+        "2026-12-25 10:00:00 INFO Application startup initiated",
+        "2026-12-25 10:00:01 INFO Loading application dependencies",
+        "2026-12-25 10:00:02 ERROR ModuleNotFoundError: No module named requests",
+        "2026-12-25 10:00:03 INFO Retrying application initialization"
+      ],
+      "error_message": "2026-12-25 10:00:01 INFO Loading application dependencies",
+      "error_type": "Unknown error",
+      "exception": null,
+      "exception_message": null,
+      "line_number": 2,
+      "message": "2026-12-25 10:00:01 INFO Loading application dependencies",
+      "severity": "INFO",
+      "timestamp": "2026-12-25 10:00:01"
+    },
+    {
+      "category": "Dependency",
+      "context": [
+        "2026-12-25 10:00:00 INFO Application startup initiated",
+        "2026-12-25 10:00:01 INFO Loading application dependencies",
+        "2026-12-25 10:00:02 ERROR ModuleNotFoundError: No module named requests",
+        "2026-12-25 10:00:03 INFO Retrying application initialization",
+        "2026-12-25 10:00:04 WARNING Application initialization incomplete"
+      ],
+      "error_message": "No module named requests",
+      "error_type": "Dependency/import error",
+      "exception": "ModuleNotFoundError",
+      "exception_message": "No module named requests",
+      "line_number": 3,
+      "message": "2026-12-25 10:00:02 ERROR ModuleNotFoundError: No module named requests",
+      "severity": "ERROR",
+      "timestamp": "2026-12-25 10:00:02"
+    },
+    {
+      "category": "General",
+      "context": [
+        "2026-12-25 10:00:01 INFO Loading application dependencies",
+        "2026-12-25 10:00:02 ERROR ModuleNotFoundError: No module named requests",
+        "2026-12-25 10:00:03 INFO Retrying application initialization",
+        "2026-12-25 10:00:04 WARNING Application initialization incomplete"
+      ],
+      "error_message": "2026-12-25 10:00:03 INFO Retrying application initialization",
+      "error_type": "Unknown error",
+      "exception": null,
+      "exception_message": null,
+      "line_number": 4,
+      "message": "2026-12-25 10:00:03 INFO Retrying application initialization",
+      "severity": "INFO",
+      "timestamp": "2026-12-25 10:00:03"
+    },
+    {
+      "category": "General",
+      "context": [
+        "2026-12-25 10:00:02 ERROR ModuleNotFoundError: No module named requests",
+        "2026-12-25 10:00:03 INFO Retrying application initialization",
+        "2026-12-25 10:00:04 WARNING Application initialization incomplete"
+      ],
+      "error_message": "2026-12-25 10:00:04 WARNING Application initialization incomplete",
+      "error_type": "Unknown error",
+      "exception": null,
+      "exception_message": null,
+      "line_number": 5,
+      "message": "2026-12-25 10:00:04 WARNING Application initialization incomplete",
+      "severity": "WARNING",
+      "timestamp": "2026-12-25 10:00:04"
+    }
+  ],
+  "failure_analysis": {
+    "failure_sequence": [
+      {
+        "category": "Dependency",
+        "classification": "First observed failure",
+        "error_message": "No module named requests",
+        "error_type": "Dependency/import error",
+        "exception": "ModuleNotFoundError",
+        "line_number": 3,
+        "message": "2026-12-25 10:00:02 ERROR ModuleNotFoundError: No module named requests",
+        "relationship": "Earliest failure-level event in the supplied log; not necessarily the root cause."
+      }
+    ],
+    "first_observed_failure": {
+      "category": "Dependency",
+      "error_message": "No module named requests",
+      "error_type": "Dependency/import error",
+      "exception": "ModuleNotFoundError",
+      "line_number": 3,
+      "message": "2026-12-25 10:00:02 ERROR ModuleNotFoundError: No module named requests"
+    },
+    "repeated_errors": []
+  },
+  "filename": "api_test.log",
+  "recommendations": [
+    {
+      "category": "Dependency",
+      "documents": [
+        {
+          "category": "Python Dependencies",
+          "common_causes": [
+            "The required Python package or module is not installed.",
+            "The package is installed in a different Python environment.",
+            "The active virtual environment is not activated.",
+            "The module name is misspelled.",
+            "The project or module search path is incorrectly configured.",
+            "A required dependency is missing from the project installation."
+          ],
+          "explanation": "ModuleNotFoundError occurs when Python cannot find a module or package required by an import statement. Typical messages include No module named pandas, No module named requests, module not found, package not installed, and Python cannot import an installed module. It commonly indicates that a required dependency is missing or unavailable in the active Python environment.",
+          "id": "PY_001",
+          "investigation_steps": [
+            "Read the missing module name from the exception message.",
+            "Identify the Python interpreter running the application.",
+            "Check whether the package is installed using python -m pip show package_name.",
+            "Verify that the correct virtual environment is activated.",
+            "Install the missing dependency if appropriate.",
+            "Verify the import statement and module search path."
+          ],
+          "similarity_score": 0.6914837956428528,
+          "source_url": "https://docs.python.org/3/library/exceptions.html#ModuleNotFoundError",
+          "title": "Understanding ModuleNotFoundError - Missing Python Module or Package"
+        },
+        {
+          "category": "Python Imports",
+          "common_causes": [
+            "The requested function, class, or variable does not exist in the module.",
+            "The requested name is misspelled.",
+            "Circular imports between modules.",
+            "The installed package version does not provide the requested name.",
+            "Incorrect relative or absolute import statements.",
+            "The module is partially initialized during a circular import."
+          ],
+          "explanation": "ImportError occurs when Python finds a module but cannot complete the requested import. Common messages include cannot import name, cannot import function, cannot import class, attempted relative import with no known parent package, and partially initialized module. Unlike ModuleNotFoundError, the requested module may exist, but a specific name or import operation is unavailable.",
+          "id": "PY_002",
+          "investigation_steps": [
+            "Identify the exact module and requested name mentioned in the exception.",
+            "Verify that the requested function, class, or variable exists in the module.",
+            "Check spelling and capitalization.",
+            "Inspect related imports for circular dependencies.",
+            "Verify the installed package version.",
+            "Test the import independently and review the package structure."
+          ],
+          "similarity_score": 0.6445884108543396,
+          "source_url": "https://docs.python.org/3/library/exceptions.html#ImportError",
+          "title": "Understanding ImportError - Missing Imported Name or Symbol"
+        },
+        {
+          "category": "Python Programming",
+          "common_causes": [
+            "Using an attribute that does not exist.",
+            "Calling a method on an unexpected object type.",
+            "A variable contains None instead of the expected object.",
+            "Incorrect attribute or method spelling."
+          ],
+          "explanation": "AttributeError occurs when an object does not support the requested attribute or method.",
+          "id": "PY_009",
+          "investigation_steps": [
+            "Identify the object and missing attribute.",
+            "Inspect the object's actual type.",
+            "Check whether the object is None.",
+            "Verify the attribute name and class definition.",
+            "Trace where the object was created or assigned."
+          ],
+          "similarity_score": 0.39158326387405396,
+          "source_url": "https://docs.python.org/3/library/exceptions.html#AttributeError",
+          "title": "Understanding AttributeError"
+        }
+      ],
+      "error_type": "Dependency/import error",
+      "exception": "ModuleNotFoundError",
+      "line_numbers": [
+        3
+      ],
+      "message": "No module named requests",
+      "query": "ModuleNotFoundError Dependency/import error No module named requests Category: Dependency",
+      "sufficient_documentation_found": true,
+      "supported_error": true
+    }
+  ],
+  "redaction": {
+    "authorization_headers": 0,
+    "credential_urls": 0,
+    "email_addresses": 0,
+    "secret_assignments": 0
+  },
+  "status": "success",
+  "summary": {
+    "blank_lines": 0,
+    "total_errors": 1,
+    "total_events": 5,
+    "total_lines": 5,
+    "unique_errors": 1,
+    "unrecognized_lines": 0
+  },
+  "unrecognized_lines": []
+}

@@ -1,0 +1,278 @@
+{
+    "summary": {
+        "total_queries": 24,
+        "relevant_queries": 16,
+        "irrelevant_queries": 8,
+        "selected_threshold": 0.3,
+        "relevant_query_acceptance_rate": 1.0,
+        "unrelated_query_rejection_rate": 1.0,
+        "top1_accuracy": 0.9375,
+        "average_retrieval_latency_ms": 17.06
+    },
+    "test_results": [
+        {
+            "query": "The interpreter cannot locate a dependency in the active Python environment",
+            "expected_id": "PY_001",
+            "top1_id": "PY_001",
+            "top1_score": 0.6721062660217285,
+            "expected_rank": 1,
+            "expected_score": 0.6721062660217285,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 44.147
+        },
+        {
+            "query": "The package loads successfully but a requested symbol is unavailable",
+            "expected_id": "PY_002",
+            "top1_id": "PY_002",
+            "top1_score": 0.3740963339805603,
+            "expected_rank": 1,
+            "expected_score": 0.3740963339805603,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 39.461
+        },
+        {
+            "query": "A script fails because the specified input file cannot be found",
+            "expected_id": "PY_003",
+            "top1_id": "PY_003",
+            "top1_score": 0.3953903317451477,
+            "expected_rank": 1,
+            "expected_score": 0.3953903317451477,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 38.867
+        },
+        {
+            "query": "The process is blocked from reading a file by the operating system",
+            "expected_id": "PY_004",
+            "top1_id": "PY_004",
+            "top1_score": 0.6285492181777954,
+            "expected_rank": 1,
+            "expected_score": 0.6285492181777954,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 34.92
+        },
+        {
+            "query": "An operation is attempted between objects that do not support it",
+            "expected_id": "PY_005",
+            "top1_id": "PY_005",
+            "top1_score": 0.3865671753883362,
+            "expected_rank": 1,
+            "expected_score": 0.3865671753883362,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 26.704
+        },
+        {
+            "query": "A numeric conversion fails because the supplied text is malformed",
+            "expected_id": "PY_006",
+            "top1_id": "PY_006",
+            "top1_score": 0.4566103518009186,
+            "expected_rank": 1,
+            "expected_score": 0.4566103518009186,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 14.048
+        },
+        {
+            "query": "A lookup fails because the requested mapping entry is absent",
+            "expected_id": "PY_007",
+            "top1_id": "PY_007",
+            "top1_score": 0.4290669560432434,
+            "expected_rank": 1,
+            "expected_score": 0.4290669560432434,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 10.821
+        },
+        {
+            "query": "The program accesses a sequence using an invalid position",
+            "expected_id": "PY_008",
+            "top1_id": "PY_008",
+            "top1_score": 0.5135244131088257,
+            "expected_rank": 1,
+            "expected_score": 0.5135244131088257,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 10.314
+        },
+        {
+            "query": "An instance is missing the property that the code tries to access",
+            "expected_id": "PY_009",
+            "top1_id": "PY_009",
+            "top1_score": 0.3527793288230896,
+            "expected_rank": 1,
+            "expected_score": 0.3527793288230896,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 9.567
+        },
+        {
+            "query": "A client socket cannot connect because the destination host rejects the connection",
+            "expected_id": "NET_001",
+            "top1_id": "NET_001",
+            "top1_score": 0.5306574106216431,
+            "expected_rank": 1,
+            "expected_score": 0.5306574106216431,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 10.999
+        },
+        {
+            "query": "The database client gives up after waiting for a response beyond its timeout",
+            "expected_id": "DB_001",
+            "top1_id": "DB_001",
+            "top1_score": 0.6240389943122864,
+            "expected_rank": 1,
+            "expected_score": 0.6240389943122864,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 19.309
+        },
+        {
+            "query": "The application startup fails because its required configuration value is absent from the process environment",
+            "expected_id": "CFG_001",
+            "top1_id": "CFG_001",
+            "top1_score": 0.5773597955703735,
+            "expected_rank": 1,
+            "expected_score": 0.5773597955703735,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 9.959
+        },
+        {
+            "query": "The endpoint rejects incoming JSON because it does not conform to the declared request model",
+            "expected_id": "API_001",
+            "top1_id": "API_001",
+            "top1_score": 0.507420539855957,
+            "expected_rank": 1,
+            "expected_score": 0.507420539855957,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 15.339
+        },
+        {
+            "query": "A protected endpoint refuses a request because the caller has insufficient access rights",
+            "expected_id": "HTTP_001",
+            "top1_id": "PY_004",
+            "top1_score": 0.36652714014053345,
+            "expected_rank": 2,
+            "expected_score": 0.33564236760139465,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 11.562
+        },
+        {
+            "query": "The web application responds with a generic server-side failure status",
+            "expected_id": "HTTP_002",
+            "top1_id": "HTTP_002",
+            "top1_score": 0.5303199291229248,
+            "expected_rank": 1,
+            "expected_score": 0.5303199291229248,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 10.313
+        },
+        {
+            "query": "The PostgreSQL listener is refusing client connection attempts",
+            "expected_id": "DB_002",
+            "top1_id": "DB_002",
+            "top1_score": 0.47410333156585693,
+            "expected_rank": 1,
+            "expected_score": 0.47410333156585693,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 10.898
+        },
+        {
+            "query": "How do I create a personal monthly fitness schedule?",
+            "expected_id": null,
+            "top1_id": "CFG_001",
+            "top1_score": 0.04370230808854103,
+            "expected_rank": null,
+            "expected_score": null,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 11.061
+        },
+        {
+            "query": "Explain the difference between renewable and nonrenewable energy",
+            "expected_id": null,
+            "top1_id": "HTTP_001",
+            "top1_score": 0.07868269830942154,
+            "expected_rank": null,
+            "expected_score": null,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 12.634
+        },
+        {
+            "query": "What are the main ingredients used in chocolate cake?",
+            "expected_id": null,
+            "top1_id": "PY_001",
+            "top1_score": 0.056539397686719894,
+            "expected_rank": null,
+            "expected_score": null,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 11.132
+        },
+        {
+            "query": "Describe the major events of the French Revolution",
+            "expected_id": null,
+            "top1_id": "HTTP_002",
+            "top1_score": 0.10332821309566498,
+            "expected_rank": null,
+            "expected_score": null,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 12.988
+        },
+        {
+            "query": "How can I learn to play the piano as a beginner?",
+            "expected_id": null,
+            "top1_id": "PY_008",
+            "top1_score": 0.06627599895000458,
+            "expected_rank": null,
+            "expected_score": null,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 12.659
+        },
+        {
+            "query": "Explain the water cycle in simple terms",
+            "expected_id": null,
+            "top1_id": "DB_001",
+            "top1_score": 0.1294976770877838,
+            "expected_rank": null,
+            "expected_score": null,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 10.073
+        },
+        {
+            "query": "What should I pack for a beach holiday?",
+            "expected_id": null,
+            "top1_id": "CFG_001",
+            "top1_score": 0.13986337184906006,
+            "expected_rank": null,
+            "expected_score": null,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 11.922
+        },
+        {
+            "query": "Write a birthday message for my best friend",
+            "expected_id": null,
+            "top1_id": "PY_002",
+            "top1_score": 0.04515954479575157,
+            "expected_rank": null,
+            "expected_score": null,
+            "threshold": 0.3,
+            "passed": true,
+            "latency_ms": 9.744
+        }
+    ]
+}

@@ -1,0 +1,108 @@
+{
+  "blank_line_numbers": [],
+  "events": [
+    {
+      "category": "General",
+      "context": [
+        "2026-12-25 10:00:00 INFO Application startup initiated",
+        "2026-12-25 10:00:01 ERROR QuantumFluxException: xyzzy unknown anomaly",
+        "2026-12-25 10:00:02 WARNING Application initialization incomplete"
+      ],
+      "error_message": "2026-12-25 10:00:00 INFO Application startup initiated",
+      "error_type": "Unknown error",
+      "exception": null,
+      "exception_message": null,
+      "line_number": 1,
+      "message": "2026-12-25 10:00:00 INFO Application startup initiated",
+      "severity": "INFO",
+      "timestamp": "2026-12-25 10:00:00"
+    },
+    {
+      "category": "Python",
+      "context": [
+        "2026-12-25 10:00:00 INFO Application startup initiated",
+        "2026-12-25 10:00:01 ERROR QuantumFluxException: xyzzy unknown anomaly",
+        "2026-12-25 10:00:02 WARNING Application initialization incomplete"
+      ],
+      "error_message": "xyzzy unknown anomaly",
+      "error_type": "QuantumFluxException",
+      "exception": "QuantumFluxException",
+      "exception_message": "xyzzy unknown anomaly",
+      "line_number": 2,
+      "message": "2026-12-25 10:00:01 ERROR QuantumFluxException: xyzzy unknown anomaly",
+      "severity": "ERROR",
+      "timestamp": "2026-12-25 10:00:01"
+    },
+    {
+      "category": "General",
+      "context": [
+        "2026-12-25 10:00:00 INFO Application startup initiated",
+        "2026-12-25 10:00:01 ERROR QuantumFluxException: xyzzy unknown anomaly",
+        "2026-12-25 10:00:02 WARNING Application initialization incomplete"
+      ],
+      "error_message": "2026-12-25 10:00:02 WARNING Application initialization incomplete",
+      "error_type": "Unknown error",
+      "exception": null,
+      "exception_message": null,
+      "line_number": 3,
+      "message": "2026-12-25 10:00:02 WARNING Application initialization incomplete",
+      "severity": "WARNING",
+      "timestamp": "2026-12-25 10:00:02"
+    }
+  ],
+  "failure_analysis": {
+    "failure_sequence": [
+      {
+        "category": "Python",
+        "classification": "First observed failure",
+        "error_message": "xyzzy unknown anomaly",
+        "error_type": "QuantumFluxException",
+        "exception": "QuantumFluxException",
+        "line_number": 2,
+        "message": "2026-12-25 10:00:01 ERROR QuantumFluxException: xyzzy unknown anomaly",
+        "relationship": "Earliest failure-level event in the supplied log; not necessarily the root cause."
+      }
+    ],
+    "first_observed_failure": {
+      "category": "Python",
+      "error_message": "xyzzy unknown anomaly",
+      "error_type": "QuantumFluxException",
+      "exception": "QuantumFluxException",
+      "line_number": 2,
+      "message": "2026-12-25 10:00:01 ERROR QuantumFluxException: xyzzy unknown anomaly"
+    },
+    "repeated_errors": []
+  },
+  "filename": "unknown_test.log",
+  "recommendations": [
+    {
+      "category": "Python",
+      "documents": [],
+      "error_type": "QuantumFluxException",
+      "exception": "QuantumFluxException",
+      "line_numbers": [
+        2
+      ],
+      "message": "xyzzy unknown anomaly",
+      "query": "QuantumFluxException xyzzy unknown anomaly Category: Python",
+      "sufficient_documentation_found": false,
+      "supported_error": false
+    }
+  ],
+  "redaction": {
+    "authorization_headers": 0,
+    "credential_urls": 0,
+    "email_addresses": 0,
+    "secret_assignments": 0
+  },
+  "status": "success",
+  "summary": {
+    "blank_lines": 0,
+    "total_errors": 1,
+    "total_events": 3,
+    "total_lines": 3,
+    "unique_errors": 1,
+    "unrecognized_lines": 0
+  },
+  "unrecognized_lines": []
+}

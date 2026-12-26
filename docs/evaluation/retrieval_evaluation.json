@@ -1,0 +1,1071 @@
+{
+    "summary": {
+        "total_queries": 33,
+        "relevant_queries": 29,
+        "irrelevant_queries": 4,
+        "top1_accuracy": 1.0,
+        "recall_at_3": 1.0,
+        "irrelevant_query_rejection_rate": 1.0,
+        "metadata_validity": 1.0,
+        "average_retrieval_latency_ms": 19.284,
+        "similarity_threshold": 0.3
+    },
+    "test_results": [
+        {
+            "query": "Python cannot import pandas",
+            "expected_document": "PY_001",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_001",
+                    "title": "Understanding ModuleNotFoundError - Missing Python Module or Package",
+                    "similarity_score": 0.5368634462356567,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ModuleNotFoundError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_002",
+                    "title": "Understanding ImportError - Missing Imported Name or Symbol",
+                    "similarity_score": 0.44524085521698,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ImportError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_008",
+                    "title": "Understanding IndexError",
+                    "similarity_score": 0.3930797576904297,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#IndexError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 215.189
+        },
+        {
+            "query": "Module is not installed",
+            "expected_document": "PY_001",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_001",
+                    "title": "Understanding ModuleNotFoundError - Missing Python Module or Package",
+                    "similarity_score": 0.5657253265380859,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ModuleNotFoundError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_002",
+                    "title": "Understanding ImportError - Missing Imported Name or Symbol",
+                    "similarity_score": 0.4829099774360657,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ImportError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_003",
+                    "title": "Understanding FileNotFoundError - Missing Files and Configuration Files",
+                    "similarity_score": 0.24710679054260254,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#FileNotFoundError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 12.352
+        },
+        {
+            "query": "No module named requests",
+            "expected_document": "PY_001",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_001",
+                    "title": "Understanding ModuleNotFoundError - Missing Python Module or Package",
+                    "similarity_score": 0.46532419323921204,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ModuleNotFoundError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_002",
+                    "title": "Understanding ImportError - Missing Imported Name or Symbol",
+                    "similarity_score": 0.42031824588775635,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ImportError"
+                },
+                {
+                    "rank": 3,
+                    "id": "HTTP_002",
+                    "title": "Investigating HTTP 500 Internal Server Errors",
+                    "similarity_score": 0.2759941518306732,
+                    "source_url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 15.277
+        },
+        {
+            "query": "Cannot import name Flask from flask",
+            "expected_document": "PY_002",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_002",
+                    "title": "Understanding ImportError - Missing Imported Name or Symbol",
+                    "similarity_score": 0.48073244094848633,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ImportError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_001",
+                    "title": "Understanding ModuleNotFoundError - Missing Python Module or Package",
+                    "similarity_score": 0.3990497589111328,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ModuleNotFoundError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_007",
+                    "title": "Understanding KeyError",
+                    "similarity_score": 0.2680959105491638,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#KeyError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 14.124
+        },
+        {
+            "query": "The module exists but the function cannot be imported",
+            "expected_document": "PY_002",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_002",
+                    "title": "Understanding ImportError - Missing Imported Name or Symbol",
+                    "similarity_score": 0.6286275386810303,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ImportError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_001",
+                    "title": "Understanding ModuleNotFoundError - Missing Python Module or Package",
+                    "similarity_score": 0.4932219088077545,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ModuleNotFoundError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_009",
+                    "title": "Understanding AttributeError",
+                    "similarity_score": 0.2761245369911194,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#AttributeError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 16.24
+        },
+        {
+            "query": "Application cannot locate config.json",
+            "expected_document": "PY_003",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_003",
+                    "title": "Understanding FileNotFoundError - Missing Files and Configuration Files",
+                    "similarity_score": 0.5743650197982788,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#FileNotFoundError"
+                },
+                {
+                    "rank": 2,
+                    "id": "CFG_001",
+                    "title": "Investigating Missing Environment Variables and Application Configuration",
+                    "similarity_score": 0.4876818060874939,
+                    "source_url": "https://docs.python.org/3/library/os.html#os.environ"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_001",
+                    "title": "Understanding ModuleNotFoundError - Missing Python Module or Package",
+                    "similarity_score": 0.22217945754528046,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ModuleNotFoundError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 13.121
+        },
+        {
+            "query": "The application says settings.yaml does not exist",
+            "expected_document": "PY_003",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_003",
+                    "title": "Understanding FileNotFoundError - Missing Files and Configuration Files",
+                    "similarity_score": 0.46339738368988037,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#FileNotFoundError"
+                },
+                {
+                    "rank": 2,
+                    "id": "CFG_001",
+                    "title": "Investigating Missing Environment Variables and Application Configuration",
+                    "similarity_score": 0.41035473346710205,
+                    "source_url": "https://docs.python.org/3/library/os.html#os.environ"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_001",
+                    "title": "Understanding ModuleNotFoundError - Missing Python Module or Package",
+                    "similarity_score": 0.17769977450370789,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ModuleNotFoundError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 15.763
+        },
+        {
+            "query": "Permission denied when trying to write a file",
+            "expected_document": "PY_004",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_004",
+                    "title": "Understanding PermissionError",
+                    "similarity_score": 0.5557054877281189,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#PermissionError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_003",
+                    "title": "Understanding FileNotFoundError - Missing Files and Configuration Files",
+                    "similarity_score": 0.3197937607765198,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#FileNotFoundError"
+                },
+                {
+                    "rank": 3,
+                    "id": "HTTP_001",
+                    "title": "Understanding HTTP 401 and 403 Errors",
+                    "similarity_score": 0.2379017174243927,
+                    "source_url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 14.279
+        },
+        {
+            "query": "Unsupported operand type when adding a string and integer",
+            "expected_document": "PY_005",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_005",
+                    "title": "Understanding TypeError - Unsupported Operations Between Data Types",
+                    "similarity_score": 0.42754626274108887,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#TypeError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_006",
+                    "title": "Understanding ValueError",
+                    "similarity_score": 0.3126183748245239,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ValueError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_008",
+                    "title": "Understanding IndexError",
+                    "similarity_score": 0.18008512258529663,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#IndexError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 14.032
+        },
+        {
+            "query": "Invalid literal when converting text to an integer",
+            "expected_document": "PY_006",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_006",
+                    "title": "Understanding ValueError",
+                    "similarity_score": 0.3807780146598816,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ValueError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_005",
+                    "title": "Understanding TypeError - Unsupported Operations Between Data Types",
+                    "similarity_score": 0.3299407958984375,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#TypeError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_008",
+                    "title": "Understanding IndexError",
+                    "similarity_score": 0.1740841567516327,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#IndexError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 14.972
+        },
+        {
+            "query": "Dictionary key user_id does not exist",
+            "expected_document": "PY_007",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_007",
+                    "title": "Understanding KeyError",
+                    "similarity_score": 0.5005002617835999,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#KeyError"
+                },
+                {
+                    "rank": 2,
+                    "id": "CFG_001",
+                    "title": "Investigating Missing Environment Variables and Application Configuration",
+                    "similarity_score": 0.2863992154598236,
+                    "source_url": "https://docs.python.org/3/library/os.html#os.environ"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_008",
+                    "title": "Understanding IndexError",
+                    "similarity_score": 0.2580047845840454,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#IndexError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 12.563
+        },
+        {
+            "query": "List index is out of range",
+            "expected_document": "PY_008",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_008",
+                    "title": "Understanding IndexError",
+                    "similarity_score": 0.5121307373046875,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#IndexError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_006",
+                    "title": "Understanding ValueError",
+                    "similarity_score": 0.19882503151893616,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ValueError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_007",
+                    "title": "Understanding KeyError",
+                    "similarity_score": 0.16511127352714539,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#KeyError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 12.86
+        },
+        {
+            "query": "NoneType object has no attribute append",
+            "expected_document": "PY_009",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_009",
+                    "title": "Understanding AttributeError",
+                    "similarity_score": 0.4771517813205719,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#AttributeError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_005",
+                    "title": "Understanding TypeError - Unsupported Operations Between Data Types",
+                    "similarity_score": 0.27472198009490967,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#TypeError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_007",
+                    "title": "Understanding KeyError",
+                    "similarity_score": 0.24626728892326355,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#KeyError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 18.494
+        },
+        {
+            "query": "Connection refused when connecting to localhost",
+            "expected_document": "NET_001",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "NET_001",
+                    "title": "Understanding ConnectionRefusedError - General Network Connection Refused",
+                    "similarity_score": 0.5520236492156982,
+                    "source_url": "https://docs.python.org/3/library/errno.html"
+                },
+                {
+                    "rank": 2,
+                    "id": "DB_002",
+                    "title": "Investigating Database Connection Refused Errors",
+                    "similarity_score": 0.5454543828964233,
+                    "source_url": "https://www.postgresql.org/docs/current/runtime-config-connection.html"
+                },
+                {
+                    "rank": 3,
+                    "id": "DB_001",
+                    "title": "Investigating Database Connection Timeouts",
+                    "similarity_score": 0.294335275888443,
+                    "source_url": "https://www.postgresql.org/docs/current/libpq-connect.html"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 11.938
+        },
+        {
+            "query": "Database server is unreachable",
+            "expected_document": "DB_002",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "DB_002",
+                    "title": "Investigating Database Connection Refused Errors",
+                    "similarity_score": 0.6349586844444275,
+                    "source_url": "https://www.postgresql.org/docs/current/runtime-config-connection.html"
+                },
+                {
+                    "rank": 2,
+                    "id": "DB_001",
+                    "title": "Investigating Database Connection Timeouts",
+                    "similarity_score": 0.5223828554153442,
+                    "source_url": "https://www.postgresql.org/docs/current/libpq-connect.html"
+                },
+                {
+                    "rank": 3,
+                    "id": "NET_001",
+                    "title": "Understanding ConnectionRefusedError - General Network Connection Refused",
+                    "similarity_score": 0.4629059433937073,
+                    "source_url": "https://docs.python.org/3/library/errno.html"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 12.295
+        },
+        {
+            "query": "PostgreSQL connection was refused",
+            "expected_document": "DB_002",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "DB_002",
+                    "title": "Investigating Database Connection Refused Errors",
+                    "similarity_score": 0.5582005977630615,
+                    "source_url": "https://www.postgresql.org/docs/current/runtime-config-connection.html"
+                },
+                {
+                    "rank": 2,
+                    "id": "NET_001",
+                    "title": "Understanding ConnectionRefusedError - General Network Connection Refused",
+                    "similarity_score": 0.49525749683380127,
+                    "source_url": "https://docs.python.org/3/library/errno.html"
+                },
+                {
+                    "rank": 3,
+                    "id": "DB_001",
+                    "title": "Investigating Database Connection Timeouts",
+                    "similarity_score": 0.33891844749450684,
+                    "source_url": "https://www.postgresql.org/docs/current/libpq-connect.html"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 14.326
+        },
+        {
+            "query": "PostgreSQL connection timed out",
+            "expected_document": "DB_001",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "DB_001",
+                    "title": "Investigating Database Connection Timeouts",
+                    "similarity_score": 0.5173586010932922,
+                    "source_url": "https://www.postgresql.org/docs/current/libpq-connect.html"
+                },
+                {
+                    "rank": 2,
+                    "id": "DB_002",
+                    "title": "Investigating Database Connection Refused Errors",
+                    "similarity_score": 0.4311804473400116,
+                    "source_url": "https://www.postgresql.org/docs/current/runtime-config-connection.html"
+                },
+                {
+                    "rank": 3,
+                    "id": "NET_001",
+                    "title": "Understanding ConnectionRefusedError - General Network Connection Refused",
+                    "similarity_score": 0.39667242765426636,
+                    "source_url": "https://docs.python.org/3/library/errno.html"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 15.511
+        },
+        {
+            "query": "SECRET_KEY is missing from environment",
+            "expected_document": "CFG_001",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "CFG_001",
+                    "title": "Investigating Missing Environment Variables and Application Configuration",
+                    "similarity_score": 0.6102756261825562,
+                    "source_url": "https://docs.python.org/3/library/os.html#os.environ"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_007",
+                    "title": "Understanding KeyError",
+                    "similarity_score": 0.32290196418762207,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#KeyError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_003",
+                    "title": "Understanding FileNotFoundError - Missing Files and Configuration Files",
+                    "similarity_score": 0.22296440601348877,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#FileNotFoundError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 10.605
+        },
+        {
+            "query": "Environment variable is undefined",
+            "expected_document": "CFG_001",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "CFG_001",
+                    "title": "Investigating Missing Environment Variables and Application Configuration",
+                    "similarity_score": 0.447737455368042,
+                    "source_url": "https://docs.python.org/3/library/os.html#os.environ"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_003",
+                    "title": "Understanding FileNotFoundError - Missing Files and Configuration Files",
+                    "similarity_score": 0.17992745339870453,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#FileNotFoundError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_009",
+                    "title": "Understanding AttributeError",
+                    "similarity_score": 0.17281243205070496,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#AttributeError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 10.967
+        },
+        {
+            "query": "FastAPI request is missing a required field",
+            "expected_document": "API_001",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "API_001",
+                    "title": "Investigating FastAPI Request Validation Errors",
+                    "similarity_score": 0.7455074787139893,
+                    "source_url": "https://fastapi.tiangolo.com/tutorial/body/"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_007",
+                    "title": "Understanding KeyError",
+                    "similarity_score": 0.275600403547287,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#KeyError"
+                },
+                {
+                    "rank": 3,
+                    "id": "HTTP_002",
+                    "title": "Investigating HTTP 500 Internal Server Errors",
+                    "similarity_score": 0.20129987597465515,
+                    "source_url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 8.623
+        },
+        {
+            "query": "API returned HTTP 401 unauthorized",
+            "expected_document": "HTTP_001",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "HTTP_001",
+                    "title": "Understanding HTTP 401 and 403 Errors",
+                    "similarity_score": 0.6716603636741638,
+                    "source_url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
+                },
+                {
+                    "rank": 2,
+                    "id": "API_001",
+                    "title": "Investigating FastAPI Request Validation Errors",
+                    "similarity_score": 0.32483094930648804,
+                    "source_url": "https://fastapi.tiangolo.com/tutorial/body/"
+                },
+                {
+                    "rank": 3,
+                    "id": "HTTP_002",
+                    "title": "Investigating HTTP 500 Internal Server Errors",
+                    "similarity_score": 0.29561567306518555,
+                    "source_url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 10.648
+        },
+        {
+            "query": "Server returned HTTP 500 internal server error",
+            "expected_document": "HTTP_002",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "HTTP_002",
+                    "title": "Investigating HTTP 500 Internal Server Errors",
+                    "similarity_score": 0.7925146222114563,
+                    "source_url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+                },
+                {
+                    "rank": 2,
+                    "id": "HTTP_001",
+                    "title": "Understanding HTTP 401 and 403 Errors",
+                    "similarity_score": 0.3755006194114685,
+                    "source_url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
+                },
+                {
+                    "rank": 3,
+                    "id": "API_001",
+                    "title": "Investigating FastAPI Request Validation Errors",
+                    "similarity_score": 0.27405494451522827,
+                    "source_url": "https://fastapi.tiangolo.com/tutorial/body/"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 13.498
+        },
+        {
+            "query": "What is the history of ancient Roman architecture?",
+            "expected_document": null,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "API_001",
+                    "title": "Investigating FastAPI Request Validation Errors",
+                    "similarity_score": 0.03966009244322777,
+                    "source_url": "https://fastapi.tiangolo.com/tutorial/body/"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_007",
+                    "title": "Understanding KeyError",
+                    "similarity_score": -0.0012434329837560654,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#KeyError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_008",
+                    "title": "Understanding IndexError",
+                    "similarity_score": -0.00182342529296875,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#IndexError"
+                }
+            ],
+            "top1_correct": null,
+            "recall_at_3_correct": null,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 11.509
+        },
+        {
+            "query": "Explain the theory of relativity",
+            "expected_document": null,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "NET_001",
+                    "title": "Understanding ConnectionRefusedError - General Network Connection Refused",
+                    "similarity_score": 0.07494576275348663,
+                    "source_url": "https://docs.python.org/3/library/errno.html"
+                },
+                {
+                    "rank": 2,
+                    "id": "DB_001",
+                    "title": "Investigating Database Connection Timeouts",
+                    "similarity_score": 0.07070554792881012,
+                    "source_url": "https://www.postgresql.org/docs/current/libpq-connect.html"
+                },
+                {
+                    "rank": 3,
+                    "id": "DB_002",
+                    "title": "Investigating Database Connection Refused Errors",
+                    "similarity_score": 0.06266018003225327,
+                    "source_url": "https://www.postgresql.org/docs/current/runtime-config-connection.html"
+                }
+            ],
+            "top1_correct": null,
+            "recall_at_3_correct": null,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 12.872
+        },
+        {
+            "query": "What are the best tourist attractions in Japan?",
+            "expected_document": null,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_003",
+                    "title": "Understanding FileNotFoundError - Missing Files and Configuration Files",
+                    "similarity_score": 0.06573109328746796,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#FileNotFoundError"
+                },
+                {
+                    "rank": 2,
+                    "id": "API_001",
+                    "title": "Investigating FastAPI Request Validation Errors",
+                    "similarity_score": 0.058913446962833405,
+                    "source_url": "https://fastapi.tiangolo.com/tutorial/body/"
+                },
+                {
+                    "rank": 3,
+                    "id": "CFG_001",
+                    "title": "Investigating Missing Environment Variables and Application Configuration",
+                    "similarity_score": 0.05056219547986984,
+                    "source_url": "https://docs.python.org/3/library/os.html#os.environ"
+                }
+            ],
+            "top1_correct": null,
+            "recall_at_3_correct": null,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 13.652
+        },
+        {
+            "query": "No module named flask",
+            "expected_document": "PY_001",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_001",
+                    "title": "Understanding ModuleNotFoundError - Missing Python Module or Package",
+                    "similarity_score": 0.5133843421936035,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ModuleNotFoundError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_002",
+                    "title": "Understanding ImportError - Missing Imported Name or Symbol",
+                    "similarity_score": 0.4487394094467163,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ImportError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_009",
+                    "title": "Understanding AttributeError",
+                    "similarity_score": 0.24597880244255066,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#AttributeError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 11.323
+        },
+        {
+            "query": "ImportError cannot import name Blueprint",
+            "expected_document": "PY_002",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_002",
+                    "title": "Understanding ImportError - Missing Imported Name or Symbol",
+                    "similarity_score": 0.567186713218689,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ImportError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_001",
+                    "title": "Understanding ModuleNotFoundError - Missing Python Module or Package",
+                    "similarity_score": 0.44396698474884033,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ModuleNotFoundError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_009",
+                    "title": "Understanding AttributeError",
+                    "similarity_score": 0.3767760694026947,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#AttributeError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 12.582
+        },
+        {
+            "query": "File or directory does not exist at the specified path",
+            "expected_document": "PY_003",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_003",
+                    "title": "Understanding FileNotFoundError - Missing Files and Configuration Files",
+                    "similarity_score": 0.5395783185958862,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#FileNotFoundError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_004",
+                    "title": "Understanding PermissionError",
+                    "similarity_score": 0.40575867891311646,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#PermissionError"
+                },
+                {
+                    "rank": 3,
+                    "id": "CFG_001",
+                    "title": "Investigating Missing Environment Variables and Application Configuration",
+                    "similarity_score": 0.3075767755508423,
+                    "source_url": "https://docs.python.org/3/library/os.html#os.environ"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 14.127
+        },
+        {
+            "query": "Access denied while opening a protected file",
+            "expected_document": "PY_004",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_004",
+                    "title": "Understanding PermissionError",
+                    "similarity_score": 0.5482851266860962,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#PermissionError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_003",
+                    "title": "Understanding FileNotFoundError - Missing Files and Configuration Files",
+                    "similarity_score": 0.2780821919441223,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#FileNotFoundError"
+                },
+                {
+                    "rank": 3,
+                    "id": "HTTP_001",
+                    "title": "Understanding HTTP 401 and 403 Errors",
+                    "similarity_score": 0.21983394026756287,
+                    "source_url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 12.549
+        },
+        {
+            "query": "Unsupported operand types for addition",
+            "expected_document": "PY_005",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_005",
+                    "title": "Understanding TypeError - Unsupported Operations Between Data Types",
+                    "similarity_score": 0.3759988844394684,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#TypeError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_006",
+                    "title": "Understanding ValueError",
+                    "similarity_score": 0.13731089234352112,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ValueError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_009",
+                    "title": "Understanding AttributeError",
+                    "similarity_score": 0.10349671542644501,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#AttributeError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 12.618
+        },
+        {
+            "query": "ValueError invalid value while converting text to integer",
+            "expected_document": "PY_006",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "PY_006",
+                    "title": "Understanding ValueError",
+                    "similarity_score": 0.6428650617599487,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#ValueError"
+                },
+                {
+                    "rank": 2,
+                    "id": "PY_005",
+                    "title": "Understanding TypeError - Unsupported Operations Between Data Types",
+                    "similarity_score": 0.48688268661499023,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#TypeError"
+                },
+                {
+                    "rank": 3,
+                    "id": "PY_008",
+                    "title": "Understanding IndexError",
+                    "similarity_score": 0.4493831992149353,
+                    "source_url": "https://docs.python.org/3/library/exceptions.html#IndexError"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 11.197
+        },
+        {
+            "query": "TCP connection to 127.0.0.1:5000 was refused",
+            "expected_document": "NET_001",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "NET_001",
+                    "title": "Understanding ConnectionRefusedError - General Network Connection Refused",
+                    "similarity_score": 0.5184688568115234,
+                    "source_url": "https://docs.python.org/3/library/errno.html"
+                },
+                {
+                    "rank": 2,
+                    "id": "DB_002",
+                    "title": "Investigating Database Connection Refused Errors",
+                    "similarity_score": 0.44848698377609253,
+                    "source_url": "https://www.postgresql.org/docs/current/runtime-config-connection.html"
+                },
+                {
+                    "rank": 3,
+                    "id": "HTTP_002",
+                    "title": "Investigating HTTP 500 Internal Server Errors",
+                    "similarity_score": 0.2813185453414917,
+                    "source_url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+                }
+            ],
+            "top1_correct": true,
+            "recall_at_3_correct": true,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 12.436
+        },
+        {
+            "query": "How do I write a poem about friendship?",
+            "expected_document": null,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "id": "NET_001",
+                    "title": "Understanding ConnectionRefusedError - General Network Connection Refused",
+                    "similarity_score": 0.09061971306800842,
+                    "source_url": "https://docs.python.org/3/library/errno.html"
+                },
+                {
+                    "rank": 2,
+                    "id": "CFG_001",
+                    "title": "Investigating Missing Environment Variables and Application Configuration",
+                    "similarity_score": 0.07065419107675552,
+                    "source_url": "https://docs.python.org/3/library/os.html#os.environ"
+                },
+                {
+                    "rank": 3,
+                    "id": "DB_002",
+                    "title": "Investigating Database Connection Refused Errors",
+                    "similarity_score": 0.06180362403392792,
+                    "source_url": "https://www.postgresql.org/docs/current/runtime-config-connection.html"
+                }
+            ],
+            "top1_correct": null,
+            "recall_at_3_correct": null,
+            "threshold_pass": true,
+            "metadata_valid": true,
+            "latency_ms": 13.842
+        }
+    ]
+}
